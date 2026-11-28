@@ -4,7 +4,7 @@ export const site = {
   name: 'Amelie Wichert',
   tagline: 'Pro DJ',
   intro:
-    'Pro DJ who likes minions and good vibes!',
+    'Pro DJ who likes minions and good vibes! Hi Mama!',
   email: '', // add an email here later and a link will appear in the sidebar
   github: 'https://github.com/maison222',
 }
