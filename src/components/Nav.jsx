@@ -7,6 +7,7 @@ export default function Nav() {
       <Link to="/" className="site-name">{site.name}</Link>
       <nav className="top-links">
         <Link to="/#projects">Projects</Link>
+        <Link to="/#about">About</Link>
         <Link to="/#contact">Contact</Link>
       </nav>
     </header>

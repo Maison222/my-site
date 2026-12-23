@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { site, projects } from '../data/content.js'
 import { getPhotos } from '../data/photos.js'
+import About from '../components/About.jsx'
 import Logo from '../components/Logo.jsx'
 import PhotoSlot from '../components/PhotoSlot.jsx'
 import ProjectPopup from '../components/ProjectPopup.jsx'
@@ -11,12 +12,11 @@ export default function Home() {
 
   return (
     <main>
-      <section className="hero" id="about">
+      <section className="hero">
         <Logo className="hero-logo" />
-        <div className="hero-row">
+        <div className="two-columns hero-row">
           <h1 className="intro">{site.intro}</h1>
           <VisitCounter />
-          <PhotoSlot className="portrait" url={getPhotos('me')[0]} name="me" alt={site.name} />
         </div>
       </section>
 
@@ -36,6 +36,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <About />
 
       {open && <ProjectPopup project={open} onClose={() => setOpen(null)} />}
     </main>

@@ -37,17 +37,21 @@
   color: var(--lilac);
 }
 
-/* Intro and photo side by side. Text and photo grow together (cqw),
-   so they stay the same height and the photo is never cut. */
+/* The whole page lines up on the same two equal columns */
+.two-columns,
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+/* cqw makes the intro grow with the page */
 .hero {
   container-type: inline-size;
 }
 
 .hero-row {
-  display: grid;
-  grid-template-columns: 39cqw auto 25cqw;
   align-items: center;
-  justify-content: space-between;
   margin-top: clamp(2rem, 4vw, 3rem);
 }
 
@@ -111,9 +115,7 @@
 }
 
 .project-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3.5rem clamp(1.5rem, 3vw, 2.5rem);
+  row-gap: 3.5rem;
   padding: 1.75rem 0 5rem;
 }
 
@@ -190,6 +192,73 @@
 
 .project .text-link {
   margin-top: 1rem;
+}
+
+/* An uneven last project fills the whole row: title left, text right */
+@media (min-width: 721px) {
+  .project:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: clamp(1.5rem, 3vw, 2.5rem);
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .project:last-child:nth-child(odd) .row-photo {
+    grid-area: 1 / 1 / 2 / -1;
+  }
+
+  .project:last-child:nth-child(odd) h3 {
+    grid-area: 2 / 1;
+  }
+
+  .project:last-child:nth-child(odd) .status {
+    grid-area: 3 / 1;
+  }
+
+  .project:last-child:nth-child(odd) .summary {
+    grid-area: 2 / 2 / span 2;
+    margin-top: 0.3rem;
+  }
+
+  .project:last-child:nth-child(odd) .text-link {
+    grid-area: 4 / 2;
+  }
+}
+
+/* About me */
+.about {
+  align-items: center;
+  padding: 1.75rem 0 5rem;
+}
+
+.about-intro {
+  color: var(--ink);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.facts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1.5rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.facts li::marker {
+  color: var(--lilac);
+}
+
+.contact {
+  align-items: start;
+  padding: 1.75rem 0 2rem;
+}
+
+.contact-text {
+  max-width: 24em;
 }
 
 /* Pop-up */
@@ -331,8 +400,6 @@
 
 /* Chat box */
 .chat {
-  max-width: 460px;
-  margin-top: 1.5rem;
   padding: 1.25rem;
   background: var(--raised);
 }
@@ -394,9 +461,14 @@
 
 /* Phones */
 @media (max-width: 720px) {
-  .hero-row {
+  .top-links {
+    gap: 0.9rem;
+    font-size: 1rem;
+  }
+
+  .two-columns {
     grid-template-columns: 1fr;
-    gap: 2rem;
+    row-gap: 1.75rem;
   }
 
   .intro {
@@ -404,14 +476,9 @@
     line-height: 1.3;
   }
 
-  .visits {
-    order: 1; /* under the photo */
-    text-align: left;
-  }
-
   .project-grid {
     grid-template-columns: 1fr;
-    gap: 2.75rem;
+    row-gap: 2.75rem;
   }
 
   .more-photos img,
