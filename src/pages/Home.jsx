@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { site, projects } from '../data/content.js'
 import { getPhotos } from '../data/photos.js'
-import About from '../components/About.jsx'
 import Logo from '../components/Logo.jsx'
 import PhotoSlot from '../components/PhotoSlot.jsx'
 import ProjectPopup from '../components/ProjectPopup.jsx'
@@ -36,8 +35,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-
-      <About />
 
       {open && <ProjectPopup project={open} onClose={() => setOpen(null)} />}
     </main>

@@ -3,6 +3,7 @@ import { Routes, Route, Link, useLocation } from 'react-router-dom'
 import Nav from './components/Nav.jsx'
 import Footer from './components/Footer.jsx'
 import Home from './pages/Home.jsx'
+import About from './pages/About.jsx'
 import Project from './pages/Project.jsx'
 import Extra from './pages/Extra.jsx'
 import './App.css'
@@ -40,6 +41,7 @@ export default function App() {
       <Nav />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
         <Route path="/project/:slug" element={<Project />} />
         <Route path="/extra" element={<Extra />} />
         <Route path="*" element={<NotFound />} />

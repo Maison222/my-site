@@ -8,15 +8,19 @@ export const site = {
   github: 'https://github.com/maison222',
 }
 
-// The About me section. Add, change or delete facts here.
+// The About me page (/about). Add, change or delete facts here.
 export const about = {
   intro: 'I love music, and I have a lot of hobbies and interests.',
   facts: [
     'Fluent in Japanese, German and English, and B1 in French',
-    'Proficient in Java',
-    'ABRSM Grade 7 in Violin and Grade 5 in Music Theory',
+    'I like creative, hands-on projects',
+  ],
+  // These show after someone clicks the button
+  musicButton: 'Click to know more about my music',
+  music: [
+    'ABRSM Grade 7 in Violin',
+    'ABRSM Grade 5 in Music Theory',
     'I also play acoustic and electric guitar, trumpet and piano for fun',
-    'My favorite color is turquoise',
   ],
 }
 

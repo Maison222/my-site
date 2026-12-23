@@ -10,6 +10,7 @@
 /* Top bar */
 .top {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
   gap: 1rem;
@@ -194,43 +195,37 @@
   margin-top: 1rem;
 }
 
-/* An uneven last project fills the whole row: title left, text right */
-@media (min-width: 721px) {
-  .project:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: clamp(1.5rem, 3vw, 2.5rem);
-    padding-top: 1.75rem;
-    border-top: 1px solid var(--line);
-  }
-
-  .project:last-child:nth-child(odd) .row-photo {
-    grid-area: 1 / 1 / 2 / -1;
-  }
-
-  .project:last-child:nth-child(odd) h3 {
-    grid-area: 2 / 1;
-  }
-
-  .project:last-child:nth-child(odd) .status {
-    grid-area: 3 / 1;
-  }
-
-  .project:last-child:nth-child(odd) .summary {
-    grid-area: 2 / 2 / span 2;
-    margin-top: 0.3rem;
-  }
-
-  .project:last-child:nth-child(odd) .text-link {
-    grid-area: 4 / 2;
-  }
+/* About me */
+.about-page h1 {
+  padding-top: clamp(2rem, 5vw, 4rem);
+  font-size: clamp(2.25rem, 6vw, 4.25rem);
 }
 
-/* About me */
 .about {
-  align-items: center;
-  padding: 1.75rem 0 5rem;
+  align-items: start;
+  padding: clamp(1.75rem, 4vw, 3rem) 0 6rem;
+}
+
+.music {
+  margin-top: 2rem;
+}
+
+.music summary {
+  width: fit-content;
+  padding: 0.7rem 1.4rem;
+  background: var(--lilac);
+  color: var(--bg);
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+}
+
+.music summary::-webkit-details-marker {
+  display: none;
+}
+
+.music summary:hover {
+  background: var(--ink);
 }
 
 .about-intro {
