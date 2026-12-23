@@ -50,6 +50,7 @@ export const projects = [
       'The site also lists events, free places to hang out and the key rules for visitors, in several languages.',
     ],
     photo: 'shibuya',
+    photoPosition: 'top',
     link: 'https://shibuya-council.vercel.app',
     linkText: 'Visit the website',
   },

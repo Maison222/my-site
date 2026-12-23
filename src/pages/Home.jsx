@@ -11,16 +11,15 @@ export default function Home() {
         <Logo className="hero-logo" />
         <div className="hero-row">
           <h1 className="intro">{site.intro}</h1>
-          <div className="portrait-box">
-            <PhotoSlot className="portrait" url={getPhotos('me')[0]} name="me" alt={site.name} />
-          </div>
+          <PhotoSlot className="portrait" url={getPhotos('me')[0]} name="me" alt={site.name} />
         </div>
       </section>
 
       <section id="projects">
         <h2 className="projects-title">Projects</h2>
+        <div className="project-grid">
         {projects.map((p) => (
-          <article key={p.slug} className="project-row">
+          <article key={p.slug} className="project">
             <PhotoSlot className="row-photo" url={getPhotos(p.photo)[0]} name={p.photo} alt={p.title} position={p.photoPosition} />
             <div className="row-head">
               <h3>
@@ -36,6 +35,7 @@ export default function Home() {
             </div>
           </article>
         ))}
+        </div>
       </section>
     </main>
   )
