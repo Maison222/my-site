@@ -23,6 +23,7 @@ export default function About() {
               ))}
             </ul>
           </details>
+          <a className="text-link about-link" href={site.linkedin} target="_blank" rel="noreferrer">See my LinkedIn</a>
         </div>
       </div>
     </main>

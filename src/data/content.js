@@ -6,6 +6,7 @@ export const site = {
   intro: 'What’s up! I like cool hardware projects, DJing, and making robots follow my orders. Enjoy my website!',
   messageKey: '7b2a8eb6-94ca-4ead-a118-665a9f628134', // Web3Forms key for the chat box (OK to be public)
   github: 'https://github.com/maison222',
+  linkedin: 'https://www.linkedin.com/in/amelie-w-38639b411/',
 }
 
 // The About me page (/about). Add, change or delete facts here.
