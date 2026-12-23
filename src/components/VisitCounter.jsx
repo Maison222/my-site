@@ -38,7 +38,7 @@ export default function VisitCounter() {
 
   return (
     <div className="visits">
-      <button type="button" className="button" onClick={click} disabled={busy}>Click on Visit!</button>
+      <button type="button" className="button" onClick={click} disabled={busy}>Say hi!</button>
       <p aria-live="polite">{text}</p>
     </div>
   )
