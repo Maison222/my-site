@@ -248,6 +248,16 @@
   height: 260px;
 }
 
+/* A photo on its own shows in full, never cropped */
+.more-photos img:only-child,
+.popup .more-photos img:only-child {
+  height: auto;
+  max-height: 80dvh;
+  flex: 0 1 auto;
+  align-self: flex-start;
+  object-fit: contain;
+}
+
 /* Reminder box, only on your own computer */
 .photo-missing {
   display: flex;
