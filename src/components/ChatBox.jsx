@@ -36,7 +36,7 @@ export default function ChatBox() {
 
   return (
     <div className="chat">
-      <p className="bubble">Hi! Send me a message and I’ll reply by email.</p>
+      <p className="bubble">Got something to say? Let me know!</p>
       {state === 'sent' ? (
         <div aria-live="polite" className="chat-done">
           <p className="bubble bubble-you">{sent}</p>
