@@ -16,7 +16,7 @@ export const about = {
     'I like creative, hands-on projects',
   ],
   // These show after someone clicks the button
-  musicButton: 'Click to know more about my music',
+  musicButton: 'Click to know more about my music life',
   music: [
     'ABRSM Grade 7 in Violin',
     'ABRSM Grade 5 in Music Theory',
@@ -32,9 +32,9 @@ export const projects = [
     slug: 't-brick',
     title: 't-Brick',
     status: 'In progress',
-    summary: 'A pocket-sized gadget that tunes your instrument and plays your music, all in one. I’m building it from a Raspberry Pi, with a case I made myself.',
+    summary: 'A pocket-sized gadget that tunes your instrument and plays your music, all in one. It’s a Python app on a Raspberry Pi, in a case I made myself.',
     description: [
-      't-Brick runs on a Raspberry Pi 3 with a 3.5-inch screen. The idea is simple: tune your instrument and listen to music, all in one. You can also download MP3s to play offline.',
+      't-Brick is a Python app that runs on a Raspberry Pi 3 with a 3.5-inch screen. The idea is simple: tune your instrument and listen to music, all in one. You can also download MP3s to play offline.',
       'The goal is to fit it in a pocket and keep the cost as low as possible.',
     ],
     photo: 't-brick',

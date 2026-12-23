@@ -30,7 +30,12 @@ export default function Home() {
               </h3>
               <p className="status">{p.status}</p>
               <p className="summary">{p.summary}</p>
-              <span className="text-link" aria-hidden="true">See more</span>
+              <div className="project-links">
+                <span className="text-link see-more" aria-hidden="true">See more</span>
+                {p.link && (
+                  <a className="text-link" href={p.link} target="_blank" rel="noreferrer">{p.linkText}</a>
+                )}
+              </div>
             </article>
           ))}
         </div>
