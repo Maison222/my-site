@@ -12,10 +12,28 @@ async function ask(action) {
   return (await res.json()).value
 }
 
+// Remembers in this browser that the person already said hi, so they count once.
+function alreadySaidHi() {
+  try {
+    return localStorage.getItem('said-hi') === 'yes'
+  } catch {
+    return false
+  }
+}
+
+function rememberHi() {
+  try {
+    localStorage.setItem('said-hi', 'yes')
+  } catch {
+    // Some private windows block this. The button still works.
+  }
+}
+
 export default function VisitCounter() {
   const [count, setCount] = useState(null)
   const [failed, setFailed] = useState(false)
   const [busy, setBusy] = useState(false)
+  const [done, setDone] = useState(alreadySaidHi)
 
   useEffect(() => {
     ask('get').then((n) => setCount((c) => c ?? n)).catch(() => {})
@@ -25,6 +43,8 @@ export default function VisitCounter() {
     setBusy(true)
     try {
       setCount(await ask('hit'))
+      setDone(true)
+      rememberHi()
       setFailed(false)
     } catch {
       setFailed(true)
@@ -38,7 +58,9 @@ export default function VisitCounter() {
 
   return (
     <div className="visits">
-      <button type="button" className="button" onClick={click} disabled={busy}>Say hi!</button>
+      <button type="button" className="button" onClick={click} disabled={busy || done}>
+        {done ? 'You said hi!' : 'Say hi!'}
+      </button>
       <p aria-live="polite">{text}</p>
     </div>
   )
