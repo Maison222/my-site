@@ -210,9 +210,9 @@
   font-size: clamp(2.25rem, 6vw, 4.25rem);
 }
 
-/* Change 320px to make the photo of you bigger or smaller */
+/* Change 190px to make the photo of you bigger or smaller */
 .about {
-  grid-template-columns: 320px 1fr;
+  grid-template-columns: 190px 1fr;
   align-items: start;
   padding: clamp(1.75rem, 4vw, 3rem) 0 6rem;
 }
@@ -237,6 +237,11 @@
 
 .music summary:hover {
   background: var(--ink);
+}
+
+.about .portrait {
+  padding: 4px;
+  border-width: 2px;
 }
 
 .about-intro {
@@ -478,7 +483,7 @@
   }
 
   .about .portrait {
-    max-width: 240px;
+    max-width: 160px;
   }
 
   .intro {
