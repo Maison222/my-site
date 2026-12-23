@@ -3,8 +3,8 @@
 
 export const site = {
   name: 'Amelie Wichert',
-  intro: 'Hi, I like cool hardware projects, DJing, and making robots follow my orders. Enjoy my website!',
-  email: '', // add an email here later and a link will appear at the bottom
+  intro: 'What’s up! I like cool hardware projects, DJing, and making robots follow my orders. Enjoy my website!',
+  messageKey: '7b2a8eb6-94ca-4ead-a118-665a9f628134', // Web3Forms key for the chat box (OK to be public)
   github: 'https://github.com/maison222',
 }
 
@@ -75,6 +75,7 @@ export const projects = [
     summary: 'A simple tool that helps students at my school work out their GPA.',
     description: [
       'My school already has a course planner, but no easy way to work out a GPA. This tool fills that gap.',
+      'I’m still building it, so there is more to come.',
     ],
     photo: 'gpa',
     link: null,
