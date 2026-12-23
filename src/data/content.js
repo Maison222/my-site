@@ -16,9 +16,9 @@ export const projects = [
     slug: 't-brick',
     title: 't-Brick',
     status: 'In progress',
-    summary: 'A pocket-sized music player I’m building from a Raspberry Pi, with a small screen and a case I made myself.',
+    summary: 'A pocket-sized gadget that tunes your instrument and plays your music, all in one. I’m building it from a Raspberry Pi, with a case I made myself.',
     description: [
-      't-Brick runs on a Raspberry Pi 3 with a 3.5-inch screen. The idea is simple: tune in to music, or download MP3s to play offline.',
+      't-Brick runs on a Raspberry Pi 3 with a 3.5-inch screen. The idea is simple: tune your instrument and listen to music, all in one. You can also download MP3s to play offline.',
       'The goal is to fit it in a pocket and keep the cost as low as possible.',
     ],
     photo: 't-brick',
@@ -58,10 +58,11 @@ export const projects = [
     slug: 'vex-robotics',
     title: 'VEX robotics',
     status: 'Current season',
-    summary: 'Competing in VEX V5 with my school team, and working on code for 60-second robot skills runs.',
+    summary: 'I compete in VEX V5 with my school team. I work on the code for our skills runs and auton.',
     description: [
       'I compete in VEX V5 Robotics with my school team. This season’s game is Override.',
-      'I work on the skills run, where the robot has 60 seconds to score as many points as it can. That means planning a route, coding it, watching what goes wrong and trying again.',
+      'I work on the code for skills and auton. In a skills run, the robot has 60 seconds to score as many points as it can. Auton is the part of a match where the robot drives itself, with no one on the controller.',
+      'That means planning a route, coding it, watching what goes wrong and trying again.',
     ],
     photo: 'vex',
     photoPosition: 'center 100%', // which part shows on the homepage
@@ -70,7 +71,7 @@ export const projects = [
   },
   {
     slug: 'gpa-calculator',
-    title: 'School GPA calculator',
+    title: 'GPA calculator',
     status: 'In progress',
     summary: 'A simple tool that helps students at my school work out their GPA.',
     description: [
