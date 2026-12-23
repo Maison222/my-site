@@ -1,45 +1,87 @@
 // Edit this file to change the text on your site.
+// Photos go in src/photos (see the README there).
 
 export const site = {
   name: 'Amelie Wichert',
-  tagline: 'Pro DJ',
-  intro:
-    'Pro DJ who likes minions and good vibes!',
-  email: '', // add an email here later and a link will appear in the sidebar
+  intro: 'Hi, I like cool hardware projects, DJing, and making robots follow my orders. Enjoy my website!',
+  email: '', // add an email here later and a link will appear at the bottom
   github: 'https://github.com/maison222',
 }
 
 // Add a new project by copying one block and changing the slug.
-// The slug becomes the page address: /project/project-one
-// To show a picture, put the file in public/images and set image: '/images/your-file.jpg'
+// The slug becomes the page address: /project/vex-robotics
+// photo is the file name in src/photos, without .jpg
 export const projects = [
   {
-    slug: 'project-one',
-    title: 'Project One',
-    summary: 'Description of project one.',
-    description: ['More about project one.'],
-    image: '',
-    link: null, // later: 'https://github.com/your-username/project-one'
+    slug: 't-brick',
+    title: 't-Brick',
+    status: 'In progress',
+    summary: 'A pocket-sized music player I’m building from a Raspberry Pi, with a small screen and a case I made myself.',
+    description: [
+      't-Brick runs on a Raspberry Pi 3 with a 3.5-inch screen. The idea is simple: tune in to music, or download MP3s to play offline.',
+      'The goal is to fit it in a pocket and keep the cost as low as possible.',
+    ],
+    photo: 't-brick',
+    photoPosition: 'center 78%', // which part shows on the homepage
+    link: null,
+    linkText: '',
   },
   {
-    slug: 'project-two',
-    title: 'Project Two',
-    summary: 'Description of project two.',
-    description: ['More about project two.'],
-    image: '',
-    link: null,
+    slug: 'music-production-club',
+    title: 'School Music Production Club',
+    status: 'Founder',
+    summary: 'A school club I started for DJing and making music. We learn to mix, record mixes and run our own events. I also built Lumen, a website for student musicians.',
+    description: [
+      'I started this club so students at my school could learn to DJ and make music together.',
+      'We practice mixing, record our own mixes and run our own events.',
+      'Lumen is the website I built to go with it. Schools can use it to show off their student musicians, and each student gets a page for their music. It is a demo for now, with sample profiles.',
+    ],
+    photo: 'music',
+    link: 'https://lumen-one-xi.vercel.app',
+    linkText: 'Visit Lumen',
   },
   {
-    slug: 'project-three',
-    title: 'Project Three',
-    summary: 'Description of project three.',
-    description: ['More about project three.'],
-    image: '',
+    slug: 'navigating-shibuya',
+    title: 'Navigating Shibuya',
+    status: 'Live',
+    summary: 'A guide to Shibuya with a map you can tap, local events and free places to spend time.',
+    description: [
+      'Tap a building on the map to see what is inside and what is on.',
+      'The site also lists events, free places to hang out and the key rules for visitors, in several languages.',
+    ],
+    photo: 'shibuya',
+    link: 'https://shibuya-council.vercel.app',
+    linkText: 'Visit the website',
+  },
+  {
+    slug: 'vex-robotics',
+    title: 'VEX robotics',
+    status: 'Current season',
+    summary: 'Competing in VEX V5 with my school team, and working on code for 60-second robot skills runs.',
+    description: [
+      'I compete in VEX V5 Robotics with my school team. This season’s game is Override.',
+      'I work on the skills run, where the robot has 60 seconds to score as many points as it can. That means planning a route, coding it, watching what goes wrong and trying again.',
+    ],
+    photo: 'vex',
+    photoPosition: 'center 100%', // which part shows on the homepage
     link: null,
+    linkText: '',
+  },
+  {
+    slug: 'gpa-calculator',
+    title: 'School GPA calculator',
+    status: 'In progress',
+    summary: 'A simple tool that helps students at my school work out their GPA.',
+    description: [
+      'My school already has a course planner, but no easy way to work out a GPA. This tool fills that gap.',
+    ],
+    photo: 'gpa',
+    link: null,
+    linkText: '',
   },
 ]
 
-// The Extra page. Edit the text here.
+// The Extra page (/extra). It has no menu link right now.
 export const extra = {
   title: 'Extra',
   text: ['this is the extra page!'],

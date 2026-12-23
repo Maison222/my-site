@@ -1,16 +1,13 @@
+/* Change the site's colors here */
 :root {
-  --bg: #eeeeef;
-  --surface: #ffffff;
-  --ink: #17181a;
-  --ink-soft: #4a4c52;
-  --ink-faint: #80838b;
-  --line: #dadade;
-  --accent: #3b49df;
+  --bg: #1f1040;
+  --raised: #2e1b5a;
+  --line: #4b3482;
+  --ink: #f3eefe;
+  --ink-soft: #c9bbe8;
+  --lilac: #c3a6ff;
 
-  --font-body: 'Manrope', system-ui, Helvetica, Arial, sans-serif;
-  --font-head: 'Space Grotesk', 'Manrope', system-ui, sans-serif;
-
-  --reading-width: 640px;
+  --font: 'Schibsted Grotesk', system-ui, Helvetica, Arial, sans-serif;
 }
 
 * {
@@ -19,19 +16,18 @@
 
 html {
   scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
   margin: 0;
   min-width: 320px;
-  min-height: 100vh;
   background: var(--bg);
   color: var(--ink-soft);
-  font-family: var(--font-body);
-  font-weight: 450;
-  line-height: 1.5;
+  font-family: var(--font);
+  font-size: 1.125rem;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
 }
 
 h1,
@@ -39,30 +35,15 @@ h2,
 h3 {
   margin: 0;
   color: var(--ink);
-  font-family: var(--font-head);
   font-weight: 600;
-}
-
-h1 {
-  font-size: 2.75rem;
-  letter-spacing: -0.035em;
-  line-height: 1.1;
-}
-
-h2 {
-  font-size: 1.5rem;
-  letter-spacing: -0.03em;
-}
-
-h3 {
-  font-size: 1.25rem;
   letter-spacing: -0.02em;
+  line-height: 1.15;
+  text-wrap: balance;
 }
 
 p {
   margin: 0;
-  max-width: var(--reading-width);
-  line-height: 1.7;
+  max-width: 60ch;
 }
 
 a {
@@ -72,6 +53,17 @@ a {
 
 a:hover {
   text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--lilac);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--lilac);
+  color: var(--bg);
 }
 
 img {
@@ -79,8 +71,8 @@ img {
   max-width: 100%;
 }
 
-@media (max-width: 860px) {
-  h1 {
-    font-size: 2rem;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }

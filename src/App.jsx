@@ -1,12 +1,13 @@
 import { useEffect } from 'react'
 import { Routes, Route, Link, useLocation } from 'react-router-dom'
 import Nav from './components/Nav.jsx'
+import Footer from './components/Footer.jsx'
 import Home from './pages/Home.jsx'
 import Project from './pages/Project.jsx'
 import Extra from './pages/Extra.jsx'
 import './App.css'
 
-// Scrolls to #about / #projects, or to the top on a new page.
+// Scrolls to #projects / #contact, or to the top on a new page.
 function ScrollManager() {
   const { pathname, hash } = useLocation()
 
@@ -28,7 +29,7 @@ function NotFound() {
   return (
     <main className="page">
       <h1>Page not found</h1>
-      <Link to="/" className="accent-link">Go home</Link>
+      <Link to="/" className="text-link">Go home</Link>
     </main>
   )
 }
@@ -37,14 +38,13 @@ export default function App() {
   return (
     <div className="shell">
       <Nav />
-      <div className="main">
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/project/:slug" element={<Project />} />
-          <Route path="/extra" element={<Extra />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </div>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/project/:slug" element={<Project />} />
+        <Route path="/extra" element={<Extra />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+      <Footer />
       <ScrollManager />
     </div>
   )
