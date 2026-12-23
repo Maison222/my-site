@@ -14,6 +14,7 @@ export const about = {
   facts: [
     'Fluent in Japanese, German and English, and B1 in French',
     'I like creative, hands-on projects',
+    'I was in a student council for Shibuya ward, where we started our own projects to make the city better',
   ],
   // These show after someone clicks the button
   musicButton: 'Click to know more about my music life',
@@ -46,11 +47,11 @@ export const projects = [
     slug: 'music-production-club',
     title: 'School Music Production Club',
     status: 'Founder',
-    summary: 'A school club I started for DJing and making music. We learn to mix, record mixes and run our own events. I also built Lumen, a website for student musicians.',
+    summary: 'A school club I started for DJing and making music. We learn to mix, record mixes and run our own events. I’m also building Lumen, a website for student musicians. It’s still under construction.',
     description: [
       'I started this club so students at my school could learn to DJ and make music together.',
       'We practice mixing, record our own mixes and run our own events.',
-      'Lumen is the website I built to go with it. Schools can use it to show off their student musicians, and each student gets a page for their music. It is a demo for now, with sample profiles.',
+      'Lumen is the website I’m building to go with it. Schools will be able to show off their student musicians, and each student gets a page for their music. It’s still under construction, so the profiles are only samples for now.',
     ],
     photo: 'music',
     link: 'https://lumen-one-xi.vercel.app',
@@ -60,8 +61,9 @@ export const projects = [
     slug: 'navigating-shibuya',
     title: 'Navigating Shibuya',
     status: 'Live',
-    summary: 'A guide to Shibuya with a map you can tap, local events and free places to spend time.',
+    summary: 'A guide to Shibuya with a map you can tap, local events and free places to spend time. I made it as part of a student council for Shibuya ward.',
     description: [
+      'I was in a student council for Shibuya ward, where we could take on our own initiatives to make the city better. This website was mine.',
       'Tap a building on the map to see what is inside and what is on.',
       'The site also lists events, free places to hang out and the key rules for visitors, in several languages.',
     ],
